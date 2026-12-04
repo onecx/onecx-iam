@@ -10,9 +10,9 @@ dependencies:
   version: 1.13.0-rc.1
 - name: onecx-iam-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 1.11.0-rc.9
+  version: 1.11.0-rc.10
 - name: onecx-iam-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.9.0-rc.4
-digest: sha256:349a7eb3bb0ba0936b703f3ee17b3874579b3e8c70251e0799f0f06f758f8da7
-generated: "2026-12-04T15:46:00.26305488Z"
+digest: sha256:45cebfb79e0819cfdb14cc77340430c89bd5e5047631e4ab55341622dd65ec64
+generated: "2026-12-04T21:14:03.498053043Z"
