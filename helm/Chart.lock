@@ -4,7 +4,7 @@ dependencies:
   version: 0.4.0
 - name: onecx-iam-svc
   repository: oci://ghcr.io/onecx/charts
-  version: 1.6.0-rc.11
+  version: 1.6.0-rc.12
 - name: onecx-iam-kc-client-operator
   repository: oci://ghcr.io/onecx/charts
   version: 1.13.0-rc.2
@@ -14,5 +14,5 @@ dependencies:
 - name: onecx-iam-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.9.0-rc.5
-digest: sha256:cbb54ce2d83acdf0ac4cb4c55a0de8d4d278aedc5869338cc2d475e11a643697
-generated: "2026-12-10T06:13:43.283996099Z"
+digest: sha256:e72f82fe64a8dc55c70616e198403f910b89598fcb89807d9c12aa343f0034a8
+generated: "2026-12-11T15:34:53.510154175Z"
